@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body {
+  font-family: 'Inter', sans-serif;
+  background-color: white;
+  color: #111827; /* Tailwind slate-900 */
+  height: 100%;
+}
+
+.dark html, .dark body {
+  background-color: #1e293b; /* Tailwind slate-800 */
+  color: #f1f5f9; /* Tailwind slate-100 */
+}
+
+#root, #__next {
+  height: 100%;
+}
